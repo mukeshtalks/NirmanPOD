@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="NirmanPOD Logo">
+  <defs>
+    <linearGradient id="podGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#CFFAFE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer rounded pod container -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0F172A"/>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="none" stroke="url(#podGrad)" stroke-width="3"/>
+
+  <!-- 8-agent ring connections -->
+  <circle cx="64" cy="64" r="34" fill="none" stroke="url(#podGrad)" stroke-width="2" stroke-dasharray="4 4" opacity="0.7"/>
+
+  <!-- Central Architect/EM core -->
+  <polygon points="64,44 81,54 81,74 64,84 47,74 47,54" fill="url(#podGrad)"/>
+  <polygon points="64,51 75,57.5 75,70.5 64,77 53,70.5 53,57.5" fill="url(#coreGrad)" opacity="0.9"/>
+
+  <!-- 8 Pod agent nodes around the ring -->
+  <circle cx="64" cy="30" r="5" fill="#22D3EE"/>
+  <circle cx="88" cy="40" r="5" fill="#38BDF8"/>
+  <circle cx="98" cy="64" r="5" fill="#6366F1"/>
+  <circle cx="88" cy="88" r="5" fill="#818CF8"/>
+  <circle cx="64" cy="98" r="5" fill="#22D3EE"/>
+  <circle cx="40" cy="88" r="5" fill="#38BDF8"/>
+  <circle cx="30" cy="64" r="5" fill="#6366F1"/>
+  <circle cx="40" cy="40" r="5" fill="#818CF8"/>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/logo.svg" alt="NirmanPOD Logo" width="96" height="96" />
+</p>
+
 # NirmanPOD — Autonomous Full-Stack Pod
 
 **NirmanPOD** is an opt-in, cross-IDE multi-agent software delivery system ("Autonomous Full-Stack Pod") that takes a product MVP specification and autonomously architects, implements, tests, containerizes, and prepares it for customer User Acceptance Testing (UAT).
@@ -73,3 +77,9 @@ Install NirmanPOD into any new project using the starter kit:
 ```
 
 For full walkthroughs, credential setup, and copy-paste MVP prompts, see [pod-starter-kit/USER_GUIDE.md](./pod-starter-kit/USER_GUIDE.md).
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
